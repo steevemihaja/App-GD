@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="780" viewBox="0 0 400 780">
+  <rect x="0" y="0" width="400" height="780" fill="#EEEEEE"/>
+  <rect x="4" y="4" width="392" height="772" rx="36" fill="#1B1B1B"/>
+  <rect x="20" y="20" width="360" height="740" rx="24" fill="white"/>
+  <clipPath id="clip"><rect x="20" y="20" width="360" height="740" rx="24"/></clipPath>
+  <g clip-path="url(#clip)" transform="translate(20,20)">
+    <rect x="0" y="0" width="360" height="740" fill="#F4F6F5"/>
+    
+        <rect x="0" y="0" width="360" height="28" fill="#2E7D32"/>
+        <text x="16" y="19" font-family="Helvetica" font-size="11" fill="white">9:41</text>
+        <text x="310" y="19" font-family="Helvetica" font-size="11" fill="white">100%</text>
+        
+    
+    
+    <rect x="0" y="28" width="360" height="52" fill="#2E7D32"/>
+    <text x="180.0" y="59.0" font-family="Helvetica" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Nouvelle demande de collecte</text>
+    
+    
+        <rect x="20" y="96" width="320" height="46" rx="10" fill="white" stroke="#DDDDDD"/>
+        <text x="34" y="112" font-family="Helvetica" font-size="9" fill="#9E9E9E">Type de déchet</text>
+        <text x="34" y="130" font-family="Helvetica" font-size="12" fill="#212121">Ménager ▾</text>
+        
+    
+        <rect x="20" y="154" width="320" height="46" rx="10" fill="white" stroke="#DDDDDD"/>
+        <text x="34" y="170" font-family="Helvetica" font-size="9" fill="#9E9E9E">Adresse de collecte</text>
+        <text x="34" y="188" font-family="Helvetica" font-size="12" fill="#212121">Lot II M 45 Ter, Antananarivo</text>
+        
+    <rect x="20" y="212" width="320" height="42" rx="10" fill="white" stroke="#2E7D32"/>
+    <text x="34" y="238" font-family="Helvetica" font-size="11" fill="#2E7D32">📍 Position: -18.8792, 47.5079</text>
+    
+        <rect x="20" y="266" width="320" height="46" rx="10" fill="white" stroke="#DDDDDD"/>
+        <text x="34" y="282" font-family="Helvetica" font-size="9" fill="#9E9E9E">Date souhaitée</text>
+        <text x="34" y="300" font-family="Helvetica" font-size="12" fill="#212121">18/08/2026</text>
+        
+    <rect x="20" y="324" width="320" height="90" rx="10" fill="white" stroke="#DDDDDD"/>
+    <text x="34" y="340" font-family="Helvetica" font-size="9" fill="#9E9E9E">Description</text>
+    <text x="34" y="358" font-family="Helvetica" font-size="11" fill="#212121">2 sacs de déchets ménagers,</text>
+    <text x="34" y="374" font-family="Helvetica" font-size="11" fill="#212121">encombrant (vieux meuble)</text>
+    <rect x="20" y="440" width="320" height="48" rx="12" fill="#2E7D32"/>
+    <text x="180.0" y="469" font-family="Helvetica" font-size="14" font-weight="bold" fill="white" text-anchor="middle">Envoyer la demande</text>
+    
+  </g>
+  <rect x="170.0" y="26" width="60" height="18" rx="9" fill="#1B1B1B"/>
+</svg>

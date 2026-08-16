@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="780" viewBox="0 0 400 780">
+  <rect x="0" y="0" width="400" height="780" fill="#EEEEEE"/>
+  <rect x="4" y="4" width="392" height="772" rx="36" fill="#1B1B1B"/>
+  <rect x="20" y="20" width="360" height="740" rx="24" fill="white"/>
+  <clipPath id="clip"><rect x="20" y="20" width="360" height="740" rx="24"/></clipPath>
+  <g clip-path="url(#clip)" transform="translate(20,20)">
+    <rect x="0" y="0" width="360" height="740" fill="#F4F6F5"/>
+    
+        <rect x="0" y="0" width="360" height="28" fill="#2E7D32"/>
+        <text x="16" y="19" font-family="Helvetica" font-size="11" fill="white">9:41</text>
+        <text x="310" y="19" font-family="Helvetica" font-size="11" fill="white">100%</text>
+        
+    
+    
+    <rect x="0" y="28" width="360" height="52" fill="#2E7D32"/>
+    <text x="180.0" y="59.0" font-family="Helvetica" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Dépôts sauvages signalés</text>
+    
+    <rect x="16" y="92" width="328" height="40" rx="10" fill="white" stroke="#DDDDDD"/>
+    <text x="32" y="117" font-family="Helvetica" font-size="11" fill="#9E9E9E">🔍  Rechercher un signalement...</text>
+    
+        <rect x="16" y="150" width="328" height="84" rx="12" fill="white" stroke="#E8E8E8" stroke-width="1"/>
+        <circle cx="46" cy="178" r="18" fill="#EF6C00" opacity="0.15"/>
+        <text x="46" y="184" font-family="Helvetica" font-size="14" text-anchor="middle">⚠</text>
+        <text x="76" y="176" font-family="Helvetica" font-size="11" font-weight="bold" fill="#212121">Dépôt d'ordures près du ma</text>
+        <text x="76" y="192" font-family="Helvetica" font-size="9" fill="#616161">Signalé le 12/08/2026</text>
+        
+    <rect x="76" y="202" width="60" height="20" rx="10" fill="#C62828" opacity="0.15"/>
+    <text x="106.0" y="216" font-family="Helvetica" font-size="10" font-weight="bold" fill="#C62828" text-anchor="middle">Élevée</text>
+    
+        
+    <rect x="144" y="202" width="60" height="20" rx="10" fill="#EF6C00" opacity="0.15"/>
+    <text x="174.0" y="216" font-family="Helvetica" font-size="10" font-weight="bold" fill="#EF6C00" text-anchor="middle">Signalé</text>
+    
+        
+        <rect x="16" y="246" width="328" height="84" rx="12" fill="white" stroke="#E8E8E8" stroke-width="1"/>
+        <circle cx="46" cy="274" r="18" fill="#EF6C00" opacity="0.15"/>
+        <text x="46" y="280" font-family="Helvetica" font-size="14" text-anchor="middle">⚠</text>
+        <text x="76" y="272" font-family="Helvetica" font-size="11" font-weight="bold" fill="#212121">Sacs plastiques bord de ro</text>
+        <text x="76" y="288" font-family="Helvetica" font-size="9" fill="#616161">Signalé le 10/08/2026</text>
+        
+    <rect x="76" y="298" width="60" height="20" rx="10" fill="#EF6C00" opacity="0.15"/>
+    <text x="106.0" y="312" font-family="Helvetica" font-size="10" font-weight="bold" fill="#EF6C00" text-anchor="middle">Moyenne</text>
+    
+        
+    <rect x="144" y="298" width="60" height="20" rx="10" fill="#1565C0" opacity="0.15"/>
+    <text x="174.0" y="312" font-family="Helvetica" font-size="10" font-weight="bold" fill="#1565C0" text-anchor="middle">Vérifié</text>
+    
+        
+        <rect x="16" y="342" width="328" height="84" rx="12" fill="white" stroke="#E8E8E8" stroke-width="1"/>
+        <circle cx="46" cy="370" r="18" fill="#EF6C00" opacity="0.15"/>
+        <text x="46" y="376" font-family="Helvetica" font-size="14" text-anchor="middle">⚠</text>
+        <text x="76" y="368" font-family="Helvetica" font-size="11" font-weight="bold" fill="#212121">Déchets de chantier abando</text>
+        <text x="76" y="384" font-family="Helvetica" font-size="9" fill="#616161">Signalé le 05/08/2026</text>
+        
+    <rect x="76" y="394" width="60" height="20" rx="10" fill="#2E7D32" opacity="0.15"/>
+    <text x="106.0" y="408" font-family="Helvetica" font-size="10" font-weight="bold" fill="#2E7D32" text-anchor="middle">Faible</text>
+    
+        
+    <rect x="144" y="394" width="60" height="20" rx="10" fill="#2E7D32" opacity="0.15"/>
+    <text x="174.0" y="408" font-family="Helvetica" font-size="10" font-weight="bold" fill="#2E7D32" text-anchor="middle">Traité</text>
+    
+        
+    <circle cx="316" cy="650" r="26" fill="#EF6C00"/>
+    <text x="316" y="656" font-family="Helvetica" font-size="16" fill="white" text-anchor="middle">+</text>
+    <rect x="0" y="676" width="360" height="64" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+        <circle cx="36.0" cy="698" r="10" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+        <text x="36.0" y="724" font-family="Helvetica" font-size="9" fill="#9E9E9E" text-anchor="middle">Accueil</text>
+        
+        <circle cx="108.0" cy="698" r="10" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+        <text x="108.0" y="724" font-family="Helvetica" font-size="9" fill="#9E9E9E" text-anchor="middle">Collectes</text>
+        
+        <circle cx="180.0" cy="698" r="10" fill="none" stroke="#2E7D32" stroke-width="2"/>
+        <text x="180.0" y="724" font-family="Helvetica" font-size="9" fill="#2E7D32" text-anchor="middle">Signal.</text>
+        
+        <circle cx="252.0" cy="698" r="10" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+        <text x="252.0" y="724" font-family="Helvetica" font-size="9" fill="#9E9E9E" text-anchor="middle">Planning</text>
+        
+        <circle cx="324.0" cy="698" r="10" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+        <text x="324.0" y="724" font-family="Helvetica" font-size="9" fill="#9E9E9E" text-anchor="middle">Profil</text>
+        
+    
+  </g>
+  <rect x="170.0" y="26" width="60" height="18" rx="9" fill="#1B1B1B"/>
+</svg>
